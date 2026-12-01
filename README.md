@@ -12,6 +12,14 @@ This is a **Static Site** — there is **no Start Command**.
 
 > If Render shows a Start Command like `bundle exec puma`, you created a **Web Service** by mistake. Delete it and use: **New → Blueprint** (reads `render.yaml`) or **New → Static Site** with Build Command empty and Publish Directory `.`.
 
+**Stuck on the Web Service screen anyway?** Scroll up, set Language/Environment to **Python 3**, Build Command: *(empty)*, Start Command:
+
+```
+python3 server.py
+```
+
+(`server.py` is included in this repo for exactly this case. The Static Site route above is still the better, free option.)
+
 ## Run locally
 
 ```bash
