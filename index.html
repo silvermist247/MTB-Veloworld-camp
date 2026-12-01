@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VELOWORLD MTB Camp — Elgin Grabouw Country Club | 3-Day Plan</title>
+<meta name="description" content="Veloworld MTB Camp at Elgin Grabouw Country Club: 3 days, 17 riders, ages 11-15. Skills, XCO, pump track, night ride and race day. Full schedule for riders, parents and coaches.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;0,800;0,900;1,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0E120E; --ink2:#161D16; --panel:#1B241B; --line:#2A362A;
+  --lime:#C8F31D; --lime2:#A8D80F; --orange:#FF6B2C; --cream:#F4F1E6; --muted:#9AA89A;
+  --radius:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--ink);color:var(--cream);line-height:1.55}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2,h3,.display{font-family:'Archivo',sans-serif;letter-spacing:-.02em}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--lime)}
+/* NAV */
+nav{position:sticky;top:0;z-index:50;background:rgba(14,18,14,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-mark{width:44px;height:44px;border-radius:12px;background:var(--lime);display:grid;place-items:center;flex-shrink:0}
+.logo b{font-family:'Archivo';font-size:20px;letter-spacing:.02em;line-height:1}
+.logo small{display:block;font-size:10px;letter-spacing:.22em;color:var(--muted);font-weight:700;margin-top:2px}
+.nav-links{display:flex;gap:22px;font-size:14px;font-weight:600;color:#D8DCD2}
+.nav-links a:hover{color:var(--lime)}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:12px 22px;font-weight:800;font-size:14px;transition:.2s}
+.btn-lime{background:var(--lime);color:var(--ink)}
+.btn-lime:hover{background:#D9FF4A;transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--cream);border:1px solid #3A4A3A}
+.btn-ghost:hover{border-color:var(--lime);color:var(--lime)}
+.btn-sm{padding:9px 16px;font-size:13px}
+/* HERO */
+.hero{position:relative;overflow:hidden;background:radial-gradient(900px 500px at 85% -10%,rgba(200,243,29,.22),transparent 60%),radial-gradient(700px 500px at -10% 110%,rgba(255,107,44,.18),transparent 60%),var(--ink)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;padding:56px 0 44px;align-items:center}
+.hero h1{font-size:clamp(42px,6vw,76px);line-height:.92;font-weight:900;text-transform:uppercase}
+.hero h1 em{font-style:italic;color:var(--lime)}
+.hero h1 .stroke{color:transparent;-webkit-text-stroke:2px var(--cream)}
+.hero p.lead{font-size:18px;color:#C9D2C4;max-width:560px;margin:18px 0 24px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero-badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.pill{border:1px solid var(--line);background:rgba(255,255,255,.04);border-radius:999px;padding:7px 13px;font-size:13px;font-weight:700}
+.pill b{color:var(--lime)}
+.hero-card{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.hero-card h3{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.mini-day{display:flex;justify-content:space-between;align-items:center;padding:13px 14px;border-radius:14px;background:#121812;border:1px solid var(--line);margin-bottom:10px}
+.mini-day strong{font-family:'Archivo'}
+.mini-day span{font-size:13px;color:var(--muted)}
+.mini-day .go{color:var(--lime);font-weight:800;font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding-bottom:36px}
+.stat{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:16px;text-align:center}
+.stat b{font-family:'Archivo';font-size:30px;color:var(--lime);display:block;line-height:1}
+.stat span{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.marquee{background:var(--lime);color:var(--ink);overflow:hidden;white-space:nowrap;padding:10px 0;font-family:'Archivo';font-weight:900;text-transform:uppercase;letter-spacing:.06em;font-size:14px}
+.marquee span{display:inline-block;padding-right:28px}
+/* SECTIONS */
+section{padding:56px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:24px}
+.sec-head h2{font-size:clamp(30px,4vw,46px);line-height:1;text-transform:uppercase;font-weight:900}
+.sec-head h2 em{color:var(--lime);font-style:italic}
+.sec-head p{color:var(--muted);max-width:520px}
+/* DAY TABS */
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.tab{border:1px solid var(--line);background:var(--panel);color:var(--cream);border-radius:16px;padding:14px 18px;text-align:left;min-width:150px;transition:.2s}
+.tab small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:800}
+.tab strong{font-family:'Archivo';font-size:18px;display:block;margin-top:2px}
+.tab.active{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.tab.active small{color:#3A4A00}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px;align-items:center}
+.chip{border:1px solid var(--line);background:transparent;color:var(--cream);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700}
+.chip.active{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.filters .spacer{flex:1}
+.day-panel{display:none}
+.day-panel.active{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.day-hero{display:grid;grid-template-columns:1.2fr .8fr;gap:16px;margin-bottom:18px}
+.day-title{background:linear-gradient(135deg,var(--lime),#8BC400);color:var(--ink);border-radius:var(--radius);padding:24px}
+.day-title h3{font-size:30px;line-height:1;text-transform:uppercase;font-weight:900}
+.day-title p{margin-top:8px;font-weight:600;color:#243300}
+.day-meta{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.day-meta div{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.day-meta div:last-child{border:0}
+.day-meta span{color:var(--muted)} .day-meta b{color:var(--lime)}
+/* TIMELINE */
+.timeline{position:relative;padding-left:22px}
+.timeline:before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.phase{font-family:'Archivo';font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--orange);font-weight:900;margin:22px 0 10px 8px}
+.phase:first-child{margin-top:4px}
+.block{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 18px 16px 20px;margin:0 0 12px 8px;display:grid;grid-template-columns:92px 1fr auto;gap:16px;align-items:start}
+.block:before{content:"";position:absolute;left:-19px;top:22px;width:12px;height:12px;border-radius:50%;background:var(--lime);border:3px solid var(--ink);box-shadow:0 0 0 2px var(--lime)}
+.block.fuel:before{background:var(--orange);box-shadow:0 0 0 2px var(--orange)}
+.block.fun:before{background:#7DD3FC;box-shadow:0 0 0 2px #7DD3FC}
+.block-time{font-family:'Archivo';font-weight:900;font-size:15px;color:var(--lime);line-height:1.2}
+.block-time small{display:block;font-family:'Inter';font-weight:600;font-size:12px;color:var(--muted)}
+.block h4{font-family:'Archivo';font-size:18px;line-height:1.15}
+.block p{font-size:14px;color:#C9D2C4;margin-top:4px}
+.block .tip{font-size:13px;color:var(--muted);margin-top:6px}
+.block .tip b{color:var(--cream)}
+.tag{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:5px 10px;white-space:nowrap;height:fit-content}
+.tag-skills{background:rgba(200,243,29,.15);color:var(--lime);border:1px solid rgba(200,243,29,.35)}
+.tag-xco{background:rgba(255,107,44,.15);color:#FFB08A;border:1px solid rgba(255,107,44,.35)}
+.tag-fuel{background:rgba(255,255,255,.08);color:var(--cream);border:1px solid var(--line)}
+.tag-fun{background:rgba(125,211,252,.15);color:#BAE6FD;border:1px solid rgba(125,211,252,.35)}
+.tag-race{background:var(--lime);color:var(--ink)}
+.hidden-block{display:none}
+/* CARDS */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p,.card li{color:#C9D2C4;font-size:15px}
+.card ul{padding-left:18px;margin-top:8px}
+.card li{margin:5px 0}
+.card .icon{font-size:28px;margin-bottom:10px}
+.inspo{border-left:4px solid var(--lime)}
+/* CHECKLIST */
+.check{display:flex;gap:12px;align-items:flex-start;padding:12px;border:1px solid var(--line);border-radius:12px;margin-bottom:8px;background:#121812;cursor:pointer}
+.check input{width:20px;height:20px;accent-color:var(--lime);margin-top:2px;flex-shrink:0}
+.check.done span{text-decoration:line-through;color:var(--muted)}
+.progress{height:10px;background:#121812;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin:12px 0 18px}
+.progress i{display:block;height:100%;background:var(--lime);width:0%;transition:.3s}
+/* SQUADS */
+.squad{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.squad h3{font-size:22px;text-transform:uppercase}
+.squad .riders{font-size:14px;color:#C9D2C4;margin-top:8px;line-height:1.7}
+.squad .coach{font-size:13px;color:var(--muted);margin-top:10px}
+.squad .coach b{color:var(--lime)}
+/* BOSS BOX */
+.boss{background:var(--cream);color:var(--ink);border-radius:24px;padding:28px}
+.boss h2{color:var(--ink)} .boss h2 em{color:#5A7A00}
+.boss p{color:#3A4038}
+.boss-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.boss-grid div{background:#fff;border:1px solid #E2DDCC;border-radius:14px;padding:14px}
+.boss-grid b{font-family:'Archivo';display:block;font-size:22px}
+.boss-grid span{font-size:13px;color:#5A6156}
+/* FOOTER */
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.print-note{display:none}
+@media print{nav,.tabs,.filters,.hero-cta,.no-print{display:none!important} body{background:#fff;color:#111} .block,.card,.day-meta{background:#fff;color:#111;border-color:#ccc} .block p,.card p{color:#333} .day-panel{display:block!important;page-break-inside:avoid}}
+@media(max-width:860px){
+  .hero-grid,.day-hero,.grid3,.grid2,.boss-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .nav-links{display:none}
+  .block{grid-template-columns:1fr;gap:8px}
+  .block-time{display:flex;gap:8px;align-items:center}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-in">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M2 18L8 7l3.5 5L14 9l8 9H2z" fill="#0E120E"/><circle cx="18.5" cy="5.5" r="2" fill="#FF6B2C"/></svg>
+      </span>
+      <span><b>VELOWORLD</b><small>MTB CAMP • EST. FOR RIDERS</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="#venue">Venue</a><a href="#schedule">3-Day Plan</a><a href="#skills">Skills</a><a href="#bring">What to Bring</a><a href="#squads">Squads</a><a href="#boss">For Boss / Parents</a>
+    </div>
+    <button class="btn btn-lime btn-sm" onclick="window.print()">🖨 Print Schedule</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Skills Coach + XCO Coach • Ages 11–15 • 17 Riders • Elgin Grabouw Country Club</p>
+        <h1>3 Days.<br><span class="stroke">17 Riders.</span><br><em>One Legend.</em></h1>
+        <p class="lead">The Veloworld MTB Camp is built like the best camps in the world — Crankworx energy, Val di Sole race craft, and Whistler-style skills progression — but made for our riders, our trails, and our tribe. Every hour is planned. Every rider gets faster, braver, and more confident. This year: pine forests, singletrack and dam views at <b style="color:var(--cream)">Elgin Grabouw Country Club</b>.</p>
+        <div class="hero-cta">
+          <a class="btn btn-lime" href="#schedule">▶ View the 3 Days</a>
+          <a class="btn btn-ghost" href="#bring">✓ What to Bring</a>
+        </div>
+        <div class="hero-badges">
+          <span class="pill">📍 <b>Elgin Grabouw Country Club</b></span>
+          <span class="pill">🚵 <b>Skills + XCO</b> every day</span>
+          <span class="pill">🌙 <b>Night ride</b> on Day 2</span>
+          <span class="pill">🏆 <b>Veloworld Cup</b> on Day 3</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>At a glance — tap a day below</h3>
+        <div class="mini-day"><div><strong>Day 1 — Arrive &amp; Ignite</strong><br><span>Welcome, bike lab, first skills &amp; team games</span></div><span class="go">FRI →</span></div>
+        <div class="mini-day"><div><strong>Day 2 — Build the Engine</strong><br><span>XCO power, technical trails, maintenance &amp; night ride</span></div><span class="go">SAT →</span></div>
+        <div class="mini-day"><div><strong>Day 3 — Race Like a Pro</strong><br><span>Skills gauntlet, Veloworld Cup, podium &amp; celebration</span></div><span class="go">SUN →</span></div>
+        <p style="font-size:13px;color:var(--muted);margin-top:6px">📍 <b style="color:var(--cream)">Elgin Grabouw Country Club, Elgin Valley</b> — clubhouse base, pine-forest trails &amp; Oak Valley singletrack on our doorstep.</p>
+        <p style="font-size:13px;color:var(--muted);margin-top:6px">⏰ Days run <b style="color:var(--cream)">07:00 – 20:30</b> • Breakfast, lunch, dinner, snacks &amp; free time are built in every day.</p>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>17</b><span>Riders</span></div>
+      <div class="stat"><b>11–15</b><span>Age group</span></div>
+      <div class="stat"><b>3</b><span>Days • 30+ sessions</span></div>
+      <div class="stat"><b>3</b><span>Squads • 1 tribe</span></div>
+    </div>
+  </div>
+  <div class="marquee"><span>SKILLS ✦ XCO ✦ PUMP TRACK ✦ NIGHT RIDE ✦ TEAM CHALLENGES ✦ VELOWORLD CUP ✦ FUEL • REST • REPEAT ✦&nbsp;</span><span>SKILLS ✦ XCO ✦ PUMP TRACK ✦ NIGHT RIDE ✦ TEAM CHALLENGES ✦ VELOWORLD CUP ✦ FUEL • REST • REPEAT ✦&nbsp;</span></div>
+</header>
+
+<!-- VENUE -->
+<section id="venue" style="padding:48px 0 8px">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">📍 Camp Venue</p><h2>Elgin Grabouw<br><em>Country Club</em></h2></div>
+      <p>Our home for 3 days: rolling pine forests, flowing singletrack, orchards and mountain views in the heart of the Elgin Valley — with the clubhouse, dam and restaurant as our base camp.</p>
+    </div>
+    <div class="grid3">
+      <div class="card inspo"><div class="icon">🌲</div><h3>The Trails</h3><p>Pine-forest singletrack and Oak Valley trails right from the clubhouse. Flowing sections, rocky bits and proper climbs — perfect for skills progression and XCO training without long transfers.</p></div>
+      <div class="card inspo"><div class="icon">🏠</div><h3>Base Camp</h3><p>Clubhouse for meals, briefings and the chill zone. Chalets / accommodation, restaurant, dam views and safe bike parking. Everything in one place — riders, coaches and parents know exactly where to be.</p></div>
+      <div class="card inspo"><div class="icon">🗺️</div><h3>Getting There</h3><p>Elgin Valley, Western Cape — easy drive from Cape Town via the N2. Follow signs for Elgin Grabouw Country Club. Park at the clubhouse, check in at reception, and look for the Veloworld flags.</p><p style="margin-top:12px"><a class="btn btn-lime btn-sm" href="https://www.google.com/maps/search/?api=1&query=Elgin+Grabouw+Country+Club" target="_blank" rel="noopener">Open in Google Maps ↗</a></p></div>
+    </div>
+    <div class="card" style="margin-top:16px"><h3>🗓️ How we'll use the venue</h3><p><b style="color:var(--cream)">Clubhouse:</b> breakfast, lunch, dinner, briefings &amp; campfire • <b style="color:var(--cream)">Skills area / lawn:</b> bike lab, skills blocks &amp; games • <b style="color:var(--cream)">Pine-forest trails:</b> XCO blocks, guided ride &amp; night ride • <b style="color:var(--cream)">Race course:</b> Veloworld Cup loop on Day 3 • <b style="color:var(--cream)">Dam &amp; chill zone:</b> free time, showers &amp; downtime.</p></div>
+  </div>
+</section>
+
+<!-- SCHEDULE -->
+<section id="schedule">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow">The Full Plan</p><h2>Pick a day.<br><em>See every hour.</em></h2></div>
+      <p>Boss, rider or parent — tap <b style="color:var(--cream)">Day 1, 2 or 3</b> to see breakfast, training, lunch, free time and evening plans. Use the filters to show only Skills, XCO, Fuel or Fun.</p>
+    </div>
+
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-day="day1"><small>Day 1 • Friday</small><strong>Arrive &amp; Ignite</strong></button>
+      <button class="tab" data-day="day2"><small>Day 2 • Saturday</small><strong>Build the Engine</strong></button>
+      <button class="tab" data-day="day3"><small>Day 3 • Sunday</small><strong>Race Like a Pro</strong></button>
+      <button class="tab" data-day="overview"><small>All Days</small><strong>Overview</strong></button>
+    </div>
+
+    <div class="filters no-print">
+      <span style="font-size:13px;color:var(--muted);font-weight:700">SHOW:</span>
+      <button class="chip active" data-filter="all">All</button>
+      <button class="chip" data-filter="skills">🎯 Skills</button>
+      <button class="chip" data-filter="xco">🔥 XCO / Fitness</button>
+      <button class="chip" data-filter="fuel">🍽 Fuel &amp; Rest</button>
+      <button class="chip" data-filter="fun">🎉 Fun &amp; Games</button>
+      <span class="spacer"></span>
+      <button class="btn btn-ghost btn-sm" onclick="window.print()">🖨 Print / Save PDF</button>
+    </div>
+
+    <!-- DAY 1 -->
+    <div class="day-panel active" id="day1">
+      <div class="day-hero">
+        <div class="day-title"><p class="eyebrow" style="color:#243300">Day 1 • Friday</p><h3>Arrive &amp; Ignite 🔥</h3><p>Goal: settle in, check every bike, learn the camp rules, and get the first taste of skills + XCO. No rider left unsure where to be or what to do.</p></div>
+        <div class="day-meta"><div><span>Wake / Breakfast</span><b>07:00</b></div><div><span>Main training</span><b>08:15 – 12:30</b></div><div><span>Lunch + Free time</span><b>12:30 – 14:00</b></div><div><span>Evening</span><b>18:00 – 20:30</b></div><div><span>Focus</span><b>Confidence &amp; Tribe</b></div></div>
+      </div>
+      <div class="timeline">
+        <p class="phase">☀️ Morning — Fuel &amp; First Skills</p>
+        <div class="block fuel" data-cat="fuel"><div class="block-time">07:00<small>30 min</small></div><div><h4>🍳 Breakfast — Fuel Station</h4><p>Eggs, oats, toast, fruit &amp; juice. Riders choose their fuel plate for the day. Hydration bottles filled.</p><p class="tip"><b>Coach tip:</b> Eat like a pro — protein + carbs = power on the trail.</p></div><span class="tag tag-fuel">Fuel</span></div>
+        <div class="block" data-cat="fun"><div class="block-time">07:45<small>30 min</small></div><div><h4>👋 Welcome &amp; Camp Kickoff — Clubhouse</h4><p>Veloworld welcome at Elgin Grabouw Country Club, camp jerseys &amp; numbers, squad reveal (3 squads), camp rules, safety briefing and the Golden Rule: <i>look out for each other.</i></p><p class="tip"><b>Best-camp idea:</b> Like Crankworx athlete check-in — every rider feels like a pro from minute one.</p></div><span class="tag tag-fun">Welcome</span></div>
+        <div class="block" data-cat="skills"><div class="block-time">08:15<small>60 min</small></div><div><h4>🔧 Bike Check &amp; Setup Lab</h4><p>Coaches check brakes, tyres, chains, helmets &amp; fit. Riders learn the ABC check (Air, Brakes, Chain) and set tyre pressure for our trails.</p><p class="tip"><b>Skill:</b> Every rider can do their own pre-ride check by lunch.</p></div><span class="tag tag-skills">Skills</span></div>
+        <div class="block" data-cat="skills"><div class="block-time">09:30<small>75 min</small></div><div><h4>🎯 Skills Block 1 — Body Position &amp; Balance</h4><p>Ready position, looking ahead, braking, cornering basics and berms on the skills area. Small groups by ability so 11s and 15s both progress.</p><p class="tip"><b>Progression:</b> Slow → controlled → fast. No one is rushed.</p></div><span class="tag tag-skills">Skills</span></div>
+        <div class="block fuel" data-cat="fuel"><div class="block-time">11:00<small>15 min</small></div><div><h4>🍎 Snack &amp; Hydration Break</h4><p>Fruit, muesli bars &amp; water. Quick stretch and sun cream top-up.</p></div><span class="tag tag-fuel">Fuel</span></div>
+        <div class="block" data-cat="xco"><div class="block-time">11:15<small>75 min</small></div><div><h4>🔥 XCO Block 1 — Climb &amp; Descend Technique</h4><p>Gear selection, standing vs seated climbing, descending posture and line choice on a short loop. Intro to pacing: strong, not sprint-and-die.</p><p class="tip"><b>XCO coach focus:</b> Smooth pedalling + smart gears beats brute force.</p></div><span class="tag tag-xco">XCO</span></div>
+        <p class="phase">🌤️ Midday — Lunch &amp; Free Time</p>
+        <div class="block fuel" data-cat="fuel"><div class="block-time">12:30<small>90 min</small></div><div><h4>🍔 Lunch + Free Time</h4><p>Hot lunch, then free time: pump track free ride, chill zone, board games, bike wash station. Coaches on duty, no rider alone.</p><p class="tip"><b>Rule:</b> Free time is earned rest — eat, hydrate, recharge.</p></div><span class="tag tag-fuel">Fuel</span></div>
+        <p class="phase">🌇 Afternoon — Team Challenge &amp; Games</p>
+        <div class="block" data-cat="fun"><div class="block-time">14:00<small>90 min</small></div><div><h4>🗺️ Team Challenge 1 — Trail Treasure Hunt</h4><p>Squads solve clues around camp &amp; trails, find checkpoints, and complete mini bike tasks (name a part, do a track stand). Points for teamwork, not just speed.</p><p class="tip"><b>Best-camp idea:</b> Inspired by Whistler camp team missions — bonds the tribe fast.</p></div><span class="tag tag-fun">Team</span></div>
+        <div class="block" data-cat="skills"><div class="block-time">15:45<small>75 min</small></div><div><h4>🎯 Skills Games — Slow Race, Limbo &amp; Bunny Hop Battle</h4><p>Fun, low-pressure games that secretly teach balance, control and front-wheel lifts. Everyone competes, everyone cheers.</p></div><span class="tag tag-skills">Skills</span></div>
+        <div class="block fun" data-cat="fun"><div class="block-time">17:00<small>60 min</small></div><div><h4>🚿 Free Time / Showers &amp; Chill</h4><p>Shower, change, free ride or chill zone. Bikes parked &amp; locked in the Veloworld bike park.</p></div><span class="tag tag-fun">Free Time</span></div>
+        <p class="phase">🌙 Evening — Dinner &amp; Campfire</p>
+        <div class="block fuel" data-cat="fuel"><div class="block-time">18:00<small>60 min</small></div><div><h4>🍽️ Dinner</h4><p>Big camp dinner — pasta / braai style, salad &amp; dessert. Squad of the day announced.</p></div><span class="tag tag-fuel">Fuel</span></div>
+        <div class="block fun" data-cat="fun"><div class="block-time">19:15<small>60 min</small></div><div><h4>🔥 Campfire Stories + Pro Talk</h4><p>Coach &amp; guest rider share their journey, biggest crash-to-comeback story, and answer rider questions. Short video clips of world-class XCO racing.</p><p class="tip"><b>Inspiration:</b> Real stories from real riders — proof that progress takes time.</p></div><span class="tag tag-fun">Evening</span></div>
+        <div class="block fuel" data-cat="fuel"><div class="block-time">20:30<small>30 min</small></div><div><h4>😴 Wind Down &amp; Lights Out</h4><p>Kit ready for Day 2, bottles filled, lights out. Early sleep = fast legs tomorrow.</p></div><span class="tag tag-fuel">Rest</span></div>
+      </div>
+    </div>
+
+    <!-- DAY 2 -->
+    <div class="day-panel" id="day2">
+      <div class="day-hero">
+        <div class="day-title"><p class="eyebrow" style="color:#243300">Day 2 • Saturday</p><h3>Build the Engine ⚙️</h3><p>Goal: the big training day. XCO fitness, technical trail riding, bike maintenance, race craft — and the legendary night ride under headlamps.</p></div>
+        <div class="day-meta"><div><span>Wake / Breakfast</span><b>06:30</b></div><div><span>Main training</span><b>07:45 – 12:30</b></div><div><span>Lunch + Free time</span><b>12:30 – 14:00</b></div><div><span>Evening</span><b>18:00 – 20:30</b></div><div><span>Focus</span><b>Fitness &amp; Technique</b></div></div>
+      </div>
+      <div class="timeline">
+        <p class="phase">☀️ Morning — Engine &amp; Technical Skills</p>
+        <div class="block fuel" data-cat="fuel"><div class="block-time">06:30<small>30 min</small></div><div><h4>🌅 Wake Up &amp; Mobility</h4><p>Gentle stretch, leg swings, core activation. No one rides cold.</p></div><span class="tag tag-fuel">Fuel</span></div>
+        <div class="block fuel" data-cat="fuel"><div class="block-time">07:00<small>45 min</small></div><div><h4>🍳 Breakfast — Race Fuel</h4><p>Big breakfast: eggs, oats, banana, toast. Riders pick their pre-ride fuel and fill bottles.</p></div><span class="tag tag-fuel">Fuel</span></div>
+        <div class="block" data-cat="xco"><div class="block-time">07:45<small>105 min</small></div><div><h4>🔥 XCO Engine Session — Intervals &amp; Climbing</h4><p>Warm-up loop, then short intervals on the climb: 3 × 2 min strong / 2 min easy. Learn to pace, breathe, and recover while moving. Heart-rate talk in simple terms.</p><p class="tip"><b>XCO coach focus:</b> Strong on the climb, smart on the descent, smooth everywhere.</p></div><span class="tag tag-xco">XCO</span></div>
+        <div class="block" data-cat="skills"><div class="block-time">09:45<small>75 min</small></div><div><h4>🎯 Skills Block 2 — Cornering, Drops &amp; Rock Gardens</h4><p>Advanced cornering (look, lean, pedal), small drops with progression, and rock-garden line choice. Optional features for stronger riders — choice, not pressure.</p></div><span class="tag tag-skills">Skills</span></div>
+        <div class="block fuel" data-cat="fuel"><div class="block-time">11:00<small>15 min</small></div><div><h4>🍎 Snack &amp; Hydration Break</h4><p>Snack, water, check bikes before the trail ride.</p></div><span class="tag tag-fuel">Fuel</span></div>
+        <div class="block" data-cat="xco"><div class="block-time">11:15<small>75 min</small></div><div><h4>🚵 Guided Technical Trail Ride — Pine Forest &amp; Oak Valley</h4><p>Coach-led group ride on the Elgin Grabouw singletrack: apply morning skills in the real world. Regroup points, sweep rider at the back — no one gets dropped.</p><p class="tip"><b>Best-camp idea:</b> Like Val di Sole guided rides — skills taught, then immediately used.</p></div><span class="tag tag-xco">XCO Ride</span></div>
+        <p class="phase">🌤️ Midday — Lunch, Maintenance &amp; Free Time</p>
+        <div class="block fuel" data-cat="fuel"><div class="block-time">12:30<small>60 min</small></div><div><h4>🍔 Lunch</h4><p>Hot lunch and refuel. Squad points updated.</p></div><span class="tag tag-fuel">Fuel</span></div>
+        <div class="block" data-cat="skills"><div class="block-time">13:30<small>60 min</small></div><div><h4>🔧 Bike Maintenance Workshop — Fix-a-Flat Race</h4><p>Every rider practises: remove wheel, fix a tube, re-inflate, check brakes. Timed squad relay — calm hands win, not panic.</p><p class="tip"><b>Life skill:</b> A rider who can fix their own bike is a rider who never gets stuck.</p></div><span class="tag tag-skills">Workshop</span></div>
+        <div class="block fun" data-cat="fun"><div class="block-time">14:30<small>60 min</small></div><div><h4>🎉 Free Time</h4><p>Pump track, chill zone, games, or rest. Coaches available for 1-on-1 tips.</p></div><span class="tag tag-fun">Free Time</span></div>
+        <p class="phase">🌇 Afternoon — Race Craft &amp; Pump Track</p>
+        <div class="block" data-cat="xco"><div class="block-time">15:30<small>75 min</small></div><div><h4>🏁 Race Skills — Starts, Drafting &amp; Line Choice</h4><p>Practice race starts, riding in a group, overtaking safely, and choosing fast lines. Short practice race on a mini loop.</p></div><span class="tag tag-xco">XCO</span></div>
+        <div class="block" data-cat="fun"><div class="block-time">17:00<small>60 min</small></div><div><h4>🏆 Pump Track Knockout</h4><p>Head-to-head pump track battles by age group. Fastest lap wins — but the loudest cheer squad wins the day.</p></div><span class="tag tag-fun">Fun</span></div>
+        <p class="phase">🌙 Evening — Dinner &amp; Night Ride</p>
+        <div class="block fuel" data-cat="fuel"><div class="block-time">18:00<small>60 min</small></div><div><h4>🍽️ Dinner</h4><p>Dinner, then headlamp check and night-ride briefing. Helmets, lights, reflective kit.</p></div><span class="tag tag-fuel">Fuel</span></div>
+        <div class="block fun" data-cat="fun"><div class="block-time">19:15<small>75 min</small></div><div><h4>🌙 Night Ride — Headlamp Adventure</h4><p>Supervised, slow, magical night ride on easy trails. Coaches front and back, regroup often. Hot chocolate at the finish.</p><p class="tip"><b>Best-camp idea:</b> The ride every rider talks about for years — done safely, with lights checked twice.</p></div><span class="tag tag-fun">Night Ride</span></div>
+        <div class="block fuel" data-cat="fuel"><div class="block-time">20:30<small>30 min</small></div><div><h4>😴 Debrief &amp; Lights Out</h4><p>Quick debrief: what clicked today? Kit ready for race day. Early night — tomorrow is race day.</p></div><span class="tag tag-fuel">Rest</span></div>
+      </div>
+    </div>
+
+    <!-- DAY 3 -->
+    <div class="day-panel" id="day3">
+      <div class="day-hero">
+        <div class="day-title"><p class="eyebrow" style="color:#243300">Day 3 • Sunday</p><h3>Race Like a Pro 🏆</h3><p>Goal: put it all together. Skills gauntlet, the Veloworld Cup mini-race, podium, celebration lunch and a send-off every rider will remember.</p></div>
+        <div class="day-meta"><div><span>Wake / Breakfast</span><b>06:30</b></div><div><span>Race</span><b>10:00 Veloworld Cup</b></div><div><span>Lunch + Celebration</span><b>12:30</b></div><div><span>Departure</span><b>15:30</b></div><div><span>Focus</span><b>Race &amp; Celebrate</b></div></div>
+      </div>
+      <div class="timeline">
+        <p class="phase">☀️ Morning — Warm-Up &amp; Skills Gauntlet</p>
+        <div class="block fuel" data-cat="fuel"><div class="block-time">06:30<small>30 min</small></div><div><h4>🌅 Wake Up &amp; Mobility</h4><p>Stretch, activate, shake out yesterday's legs.</p></div><span class="tag tag-fuel">Fuel</span></div>
+        <div class="block fuel" data-cat="fuel"><div class="block-time">07:00<small>45 min</small></div><div><h4>🍳 Breakfast — Race-Day Fuel</h4><p>Race-day breakfast: familiar foods only, eaten early. Bottles filled, numbers on.</p></div><span class="tag tag-fuel">Fuel</span></div>
+        <div class="block" data-cat="xco"><div class="block-time">07:45<small>45 min</small></div><div><h4>🚵 Warm-Up &amp; Course Preview</h4><p>Easy spin, course walk of tricky sections, race plan: start, climb, descend, finish. Coaches point out fast lines.</p></div><span class="tag tag-xco">XCO</span></div>
+        <div class="block" data-cat="skills"><div class="block-time">08:30<small>90 min</small></div><div><h4>🎯 Skills Gauntlet — Show What You've Learned</h4><p>Stations: berms, drops, rock garden, slow race, track stand. Riders rotate in squads and earn stars. Low pressure, high pride.</p><p class="tip"><b>Best-camp idea:</b> Like Crankworx skills clinics — celebrate progress, not perfection.</p></div><span class="tag tag-skills">Skills</span></div>
+        <div class="block fuel" data-cat="fuel"><div class="block-time">09:45<small>15 min</small></div><div><h4>🍎 Pre-Race Snack</h4><p>Banana / bar, water, final toilet &amp; warm-up. Nerves are normal — we breathe and smile.</p></div><span class="tag tag-fuel">Fuel</span></div>
+        <p class="phase">🏁 Race Time — Veloworld Cup</p>
+        <div class="block" data-cat="xco"><div class="block-time">10:00<small>90 min</small></div><div><h4>🏆 Veloworld Cup — XCO Mini Race</h4><p>Age-group races (11–12, 13–15), 2–3 laps on a fun, safe course. Full race format: call-up, start, finish, results. Every finisher gets a medal — every rider is a champion.</p><p class="tip"><b>Race craft:</b> Start controlled, climb strong, descend smooth, finish proud.</p></div><span class="tag tag-race">Race Day</span></div>
+        <div class="block fun" data-cat="fun"><div class="block-time">11:30<small>60 min</small></div><div><h4>🥇 Podium &amp; Awards</h4><p>Podium for each age group, plus special awards: Most Improved, Best Team Player, Skills Star, Spirit of Veloworld. Group photo.</p></div><span class="tag tag-fun">Awards</span></div>
+        <p class="phase">🌤️ Midday — Celebration &amp; Farewell</p>
+        <div class="block fuel" data-cat="fuel"><div class="block-time">12:30<small>60 min</small></div><div><h4>🍔 Celebration Lunch / BBQ</h4><p>Big celebration lunch. Riders vote for favourite camp moment. Coaches share one proud moment per rider.</p></div><span class="tag tag-fuel">Fuel</span></div>
+        <div class="block fun" data-cat="fun"><div class="block-time">13:30<small>60 min</small></div><div><h4>🎉 Farewell Jam Session — Free Ride</h4><p>Last free ride / pump track jam. Music, tricks, and just riding for joy. No coaching — just love for bikes.</p></div><span class="tag tag-fun">Free Ride</span></div>
+        <div class="block" data-cat="fun"><div class="block-time">14:30<small>60 min</small></div><div><h4>🎓 Camp Wrap &amp; Certificates</h4><p>Certificates, camp feedback (riders + parents), thank-yous, and the official Veloworld Camp group photo.</p></div><span class="tag tag-fun">Wrap</span></div>
+        <div class="block fuel" data-cat="fuel"><div class="block-time">15:30<small>—</small></div><div><h4>👋 Departure</h4><p>Parents collect riders. Bikes checked out, lost property returned. Riders leave tired, proud, and already asking when camp is next year.</p></div><span class="tag tag-fuel">Goodbye</span></div>
+      </div>
+    </div>
+
+    <!-- OVERVIEW -->
+    <div class="day-panel" id="overview">
+      <div class="grid3">
+        <div class="card"><div class="icon">🔥</div><h3>Day 1 — Arrive &amp; Ignite</h3><p><b style="color:var(--cream)">07:00</b> Breakfast → <b style="color:var(--cream)">08:15</b> Bike Lab → <b style="color:var(--cream)">09:30</b> Skills → <b style="color:var(--cream)">11:15</b> XCO → <b style="color:var(--cream)">12:30</b> Lunch + Free Time → <b style="color:var(--cream)">14:00</b> Treasure Hunt → <b style="color:var(--cream)">19:15</b> Campfire.</p></div>
+        <div class="card"><div class="icon">⚙️</div><h3>Day 2 — Build the Engine</h3><p><b style="color:var(--cream)">07:45</b> XCO Intervals → <b style="color:var(--cream)">09:45</b> Technical Skills → <b style="color:var(--cream)">11:15</b> Trail Ride → <b style="color:var(--cream)">13:30</b> Maintenance → <b style="color:var(--cream)">15:30</b> Race Skills → <b style="color:var(--cream)">19:15</b> Night Ride.</p></div>
+        <div class="card"><div class="icon">🏆</div><h3>Day 3 — Race Like a Pro</h3><p><b style="color:var(--cream)">08:30</b> Skills Gauntlet → <b style="color:var(--cream)">10:00</b> Veloworld Cup → <b style="color:var(--cream)">11:30</b> Podium → <b style="color:var(--cream)">12:30</b> Celebration BBQ → <b style="color:var(--cream)">15:30</b> Departure.</p></div>
+      </div>
+      <div class="card" style="margin-top:16px"><h3>Every day includes</h3><p>🍳 Breakfast &nbsp;•&nbsp; 🍎 Snacks &amp; hydration &nbsp;•&nbsp; 🍔 Lunch &nbsp;•&nbsp; 🎉 Free time &nbsp;•&nbsp; 🍽️ Dinner &nbsp;•&nbsp; 😴 Wind-down &amp; lights out. &nbsp; No rider is ever left guessing — the schedule is on the board, in the app, and in this page.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" style="background:var(--ink2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head"><div><p class="eyebrow">What They'll Learn</p><h2>Skills + XCO,<br><em>built like the best camps.</em></h2></div><p>We borrowed the best ideas from world-class camps — Crankworx, Val di Sole, Whistler and the Cape Epic family — and rebuilt them for 11–15 year olds on our trails.</p></div>
+    <div class="grid3">
+      <div class="card inspo"><div class="icon">🎯</div><h3>Skills Progression</h3><ul><li>Body position, braking &amp; looking ahead</li><li>Berms, cornering &amp; line choice</li><li>Drops, rock gardens &amp; features</li><li>Track stands, slow race &amp; balance games</li></ul></div>
+      <div class="card inspo"><div class="icon">🔥</div><h3>XCO Engine</h3><ul><li>Climbing technique &amp; gear choice</li><li>Intervals, pacing &amp; recovery</li><li>Race starts, drafting &amp; overtaking</li><li>Course preview &amp; race-day plan</li></ul></div>
+      <div class="card inspo"><div class="icon">🔧</div><h3>Bike &amp; Life Skills</h3><ul><li>ABC pre-ride check</li><li>Fix a flat, check brakes &amp; tyres</li><li>Fuel, hydration &amp; sun safety</li><li>Teamwork, leadership &amp; sportsmanship</li></ul></div>
+    </div>
+    <div class="grid3" style="margin-top:16px">
+      <div class="card"><h3>💡 From Crankworx</h3><p>Pro athlete energy: jerseys, numbers, podium, and celebrating every rider like a star.</p></div>
+      <div class="card"><h3>💡 From Val di Sole</h3><p>Race craft: starts, pacing, line choice and a real mini-race with age groups.</p></div>
+      <div class="card"><h3>💡 From Whistler</h3><p>Skills-first fun: games, challenges and features that make learning feel like play.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BRING -->
+<section id="bring">
+  <div class="wrap">
+    <div class="sec-head"><div><p class="eyebrow">Rider Checklist</p><h2>What to bring.<br><em>Tick it off.</em></h2></div><p>Tap each item as you pack. Your progress saves on this device. Parents: this is the list to check on Thursday night.</p></div>
+    <div class="grid2">
+      <div class="card">
+        <h3>🚲 Bike &amp; Safety (must have)</h3>
+        <div class="progress"><i id="bar1"></i></div>
+        <label class="check"><input type="checkbox" class="chk" data-group="g1"><span>Helmet (fitted, no cracks)</span></label>
+        <label class="check"><input type="checkbox" class="chk" data-group="g1"><span>Bike checked &amp; clean, brakes working</span></label>
+        <label class="check"><input type="checkbox" class="chk" data-group="g1"><span>2× water bottles + hydration pack if you have one</span></label>
+        <label class="check"><input type="checkbox" class="chk" data-group="g1"><span>Gloves &amp; riding shoes</span></label>
+        <label class="check"><input type="checkbox" class="chk" data-group="g1"><span>Headlamp + spare batteries (for night ride)</span></label>
+        <label class="check"><input type="checkbox" class="chk" data-group="g1"><span>Spare tube, pump &amp; tyre levers</span></label>
+      </div>
+      <div class="card">
+        <h3>🎒 Camp Kit</h3>
+        <div class="progress"><i id="bar2"></i></div>
+        <label class="check"><input type="checkbox" class="chk" data-group="g2"><span>Riding kit × 3 days (jersey, shorts, socks)</span></label>
+        <label class="check"><input type="checkbox" class="chk" data-group="g2"><span>Warm layer for evenings</span></label>
+        <label class="check"><input type="checkbox" class="chk" data-group="g2"><span>Sun cream, hat &amp; sunglasses</span></label>
+        <label class="check"><input type="checkbox" class="chk" data-group="g2"><span>Swimming / shower kit &amp; towel</span></label>
+        <label class="check"><input type="checkbox" class="chk" data-group="g2"><span>Medication (labelled) + allergy info</span></label>
+        <label class="check"><input type="checkbox" class="chk" data-group="g2"><span>Fun item for free time (book, game, ball)</span></label>
+      </div>
+    </div>
+    <div class="card" style="margin-top:16px"><h3>⚠️ Safety &amp; Fuel Rules — every rider, every day</h3><p>Helmet on whenever wheels move • No riding alone • Tell a coach if you feel sick, sore or unwell • Eat, drink and rest — tired riders make mistakes • Look out for your squad. <b style="color:var(--cream)">Golden Rule: we ride together, we finish together.</b></p></div>
+  </div>
+</section>
+
+<!-- SQUADS -->
+<section id="squads" style="background:var(--ink2);border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head"><div><p class="eyebrow">17 Riders • 3 Squads</p><h2>Find your squad.<br><em>Ride together.</em></h2></div><p>Squads are mixed by age and ability so everyone learns from everyone. Add rider names here before camp — coaches will finalise groups on Day 1.</p></div>
+    <div class="grid3">
+      <div class="squad"><h3>🦁 Squad A — Lions</h3><p class="riders">Rider 1 • Rider 2 • Rider 3 • Rider 4 • Rider 5 • Rider 6<br><span style="color:var(--muted)">(6 riders)</span></p><p class="coach">Coach: <b>Skills Coach</b> • Colour: <b>Lime</b></p></div>
+      <div class="squad"><h3>🦅 Squad B — Eagles</h3><p class="riders">Rider 7 • Rider 8 • Rider 9 • Rider 10 • Rider 11 • Rider 12<br><span style="color:var(--muted)">(6 riders)</span></p><p class="coach">Coach: <b>XCO Coach</b> • Colour: <b>Orange</b></p></div>
+      <div class="squad"><h3>🐺 Squad C — Wolves</h3><p class="riders">Rider 13 • Rider 14 • Rider 15 • Rider 16 • Rider 17<br><span style="color:var(--muted)">(5 riders)</span></p><p class="coach">Coach: <b>Assistant Coach</b> • Colour: <b>Sky</b></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BOSS -->
+<section id="boss">
+  <div class="wrap">
+    <div class="boss">
+      <p class="eyebrow" style="color:#5A7A00">For the Boss, Parents &amp; Coaches</p>
+      <h2 style="font-size:clamp(28px,4vw,42px);text-transform:uppercase;font-weight:900;line-height:1">The camp at a glance.<br><em>No surprises.</em></h2>
+      <p style="margin-top:10px;max-width:640px">Everything a decision-maker needs on one screen: numbers, timings, safety and what success looks like. Print this page for the camp board.</p>
+      <div class="boss-grid">
+        <div><b>📍 Elgin Grabouw CC</b><span>Elgin Valley • clubhouse base camp</span></div>
+        <div><b>17 riders</b><span>Ages 11–15 • 3 squads • mixed ability</span></div>
+        <div><b>07:00 – 20:30</b><span>Structured days • meals + free time included</span></div>
+        <div><b>2 coaches + support</b><span>Skills coach, XCO coach, sweep rider on every ride</span></div>
+        <div><b>30+ sessions</b><span>Skills, XCO, games, workshop, night ride &amp; race</span></div>
+        <div><b>Veloworld Cup</b><span>Age-group mini race on Day 3 • medals for all</span></div>
+        <div><b>Success =</b><span>Every rider faster, braver &amp; prouder on Sunday</span></div>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px">
+        <button class="btn btn-lime" onclick="window.print()">🖨 Print Full Schedule</button>
+        <a class="btn btn-ghost" style="border-color:#B9B29A;color:var(--ink)" href="#schedule">↑ Back to Days</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b style="color:var(--cream);font-family:'Archivo'">VELOWORLD MTB CAMP</b><br>📍 Elgin Grabouw Country Club • Skills • XCO • Tribe — 3 days, 17 riders, one legend.</div>
+    <div>Built for riders, parents &amp; coaches • Print this page for the camp board • <span id="year"></span></div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+// Day tabs
+const tabs=document.querySelectorAll('.tab'), panels=document.querySelectorAll('.day-panel');
+tabs.forEach(t=>t.addEventListener('click',()=>{
+  tabs.forEach(x=>x.classList.remove('active')); t.classList.add('active');
+  panels.forEach(p=>p.classList.toggle('active', p.id===t.dataset.day));
+  applyFilter();
+}));
+// Filters
+let currentFilter='all';
+const chips=document.querySelectorAll('.chip');
+chips.forEach(c=>c.addEventListener('click',()=>{
+  chips.forEach(x=>x.classList.remove('active')); c.classList.add('active');
+  currentFilter=c.dataset.filter; applyFilter();
+}));
+function applyFilter(){
+  document.querySelectorAll('.day-panel.active .block').forEach(b=>{
+    b.classList.toggle('hidden-block', currentFilter!=='all' && b.dataset.cat!==currentFilter);
+  });
+}
+// Checklist
+const chks=document.querySelectorAll('.chk');
+function updateBars(){
+  ['g1','g2'].forEach(g=>{
+    const all=document.querySelectorAll(`.chk[data-group="${g}"]`);
+    const done=[...all].filter(x=>x.checked).length;
+    const bar=document.getElementById('bar'+g.slice(1));
+    if(bar) bar.style.width = all.length? (done/all.length*100)+'%' : '0%';
+  });
+  chks.forEach(c=>c.closest('.check').classList.toggle('done', c.checked));
+  try{ localStorage.setItem('veloworld-check', JSON.stringify([...chks].map(c=>c.checked))); }catch(e){}
+}
+chks.forEach(c=>c.addEventListener('change',updateBars));
+try{
+  const saved=JSON.parse(localStorage.getItem('veloworld-check')||'null');
+  if(saved) chks.forEach((c,i)=>{ if(saved[i]!==undefined) c.checked=saved[i]; });
+}catch(e){}
+updateBars();
+</script>
+</body>
+</html>

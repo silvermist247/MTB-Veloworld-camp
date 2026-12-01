@@ -1,0 +1,22 @@
+# Render Blueprint — Veloworld MTB Camp (Static Site)
+# Docs: https://render.com/docs/blueprint-spec
+# Deploy: Render Dashboard → New → Blueprint → select this repo
+#         OR New → Static Site → connect repo (settings below are auto-detected from this file)
+
+services:
+  - type: web
+    name: veloworld-mtb-camp
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    headers:
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
+      - path: /index.html
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
