@@ -2,24 +2,15 @@
 
 **Train with purpose.**
 
-3-day MTB camp for 17 riders, ages 11–15, at **Elgin Grabouw Country Club** — by Veloworld (UCI Level 3 coaching, Western Cape, since 2015 · [veloworldza.com](https://www.veloworldza.com)).
+Veloworld December Training Camp — **11–13 December**, **Trail's End Bike Hotel, Grabouw**. Skills, XCO race simulation, bike mechanics and the ride up Hans se Kop, for riders 11 years and older. Bunk accommodation, breakfasts, dinners and trail permits included; riders pay for their own lunch. Book via [veloworldza.com](https://www.veloworldza.com/pricing-plans/coaching-packages).
 
-Design: real Veloworld brand — black, orange `#F04E23`, grey `#86868B`, chainring logo — in a clean Apple-style layout (white / `#F5F5F7`, huge type, lots of space).
+Design: new Veloworld identity (black & white, typographic — the old orange cog logo is retired) in a clean Apple-style layout.
 
-## ⚠️ Deploy on Render — read this first
+## Deploy on Render
 
-This is a **Static Site**, not an app server. There is **no Start Command**.
+This is a **Static Site** — there is **no Start Command**.
 
-> If Render asks you for a **Start Command** (e.g. it shows `bundle exec puma`), you created a **Web Service** by mistake. Delete that service and start again as below — `puma` is for Ruby apps and will fail; there is no Ruby/Gemfile in this repo.
-
-**Correct way (2 minutes):**
-
-1. Push this repo to GitHub.
-2. Render Dashboard → **New → Blueprint** → select `silvermist247/MTB-Veloworld-camp`. Render reads `render.yaml` and creates a **Static Site** automatically. → **Deploy**
-
-**Or manually:** **New → Static Site** → connect the repo → **Build Command:** *(leave empty)* → **Publish Directory:** `.` → **Deploy**. (A Static Site form has no Start Command field at all — that's how you know you're in the right place.)
-
-Live URL after deploy: `https://veloworld-mtb-camp.onrender.com`
+> If Render shows a Start Command like `bundle exec puma`, you created a **Web Service** by mistake. Delete it and use: **New → Blueprint** (reads `render.yaml`) or **New → Static Site** with Build Command empty and Publish Directory `.`.
 
 ## Run locally
 
@@ -32,10 +23,9 @@ python3 -m http.server 8000
 
 | File | What it is |
 |---|---|
-| `index.html` | The whole website (HTML + CSS + JS, one file) |
-| `images/hero.jpg`, `images/trail.jpg` | Camp / Elgin trail photography |
+| `index.html` | The whole website (HTML + CSS + JS, one file, no images to load) |
 | `render.yaml` | Render Blueprint — Static Site, no build, publish `.` |
 
 ## Before camp
 
-Add rider names (Squads), camp dates, and coach names. Official Veloworld logo file can replace the SVG chainring mark in the nav.
+Add rider names (Squads) and final coach names. If you have the new Veloworld logo as a PNG/SVG file, drop it in the repo and replace the pyramid mark + wordmark in the nav.
