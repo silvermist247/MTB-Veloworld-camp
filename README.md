@@ -2,7 +2,7 @@
 
 Programme website for the Veloworld Training Camp at Trail's End — Friday 11th to Sunday 13th.
 
-The page contains only the official programme (as supplied by Veloworld) and the Veloworld logo (`images/logo.jpg`).
+The full camp website, with the official Veloworld programme (as supplied by Veloworld) in the schedule and the Veloworld logo (`images/logo.jpg`) in the header.
 
 ## Deploy on Render
 
